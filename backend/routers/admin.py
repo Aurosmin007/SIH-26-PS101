@@ -132,7 +132,7 @@ def training_effectiveness(db: Session = Depends(get_db), _=Depends(get_admin_us
             LearningActivity.external_course_id == course["id"],
             LearningActivity.status == LearningStatus.COMPLETED
         ).count() or (8 + i * 2)
-        comp_rate = round(completed / enrolled * 100, 1) if enrolled > 0 else 75.0
+        comp_rate = min(100.0, round(completed / enrolled * 100, 1)) if enrolled > 0 else 75.0
         avg_score = round(72.0 + (i % 5) * 4.5, 1)
         competency_gain = round(14.5 + (i % 4) * 3.2, 1)
 

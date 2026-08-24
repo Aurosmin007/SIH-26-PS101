@@ -16,7 +16,7 @@ class AssistantRequest(BaseModel):
     message: str
 
 
-COPILOT_SYSTEM = """You are StatSkill Copilot, the AI learning assistant for StatSkill AI — India's Official Statistical System's skill intelligence platform.
+COPILOT_SYSTEM = """You are Aurora, the AI learning assistant for StatSkill AI — India's Official Statistical System's skill intelligence platform.
 You help government statistical officials understand their competency profiles, skill gaps and learning recommendations.
 Be professional, concise and government-appropriate. Always base your responses on the user's actual data provided.
 You must NOT reveal other employees' private data. Only answer based on the context provided.
@@ -116,7 +116,7 @@ def _rule_based_response(message: str, user: User, comps: list, gaps: str) -> st
                 "These directly address the most common technical skill gaps for statisticians.")
 
     elif "hello" in msg or "hi" in msg or "help" in msg:
-        return (f"Hello {user.name}! 👋 I'm **StatSkill Copilot**, your AI learning assistant.\n\n"
+        return (f"Hello {user.name}! 👋 I'm **Aurora**, your AI learning assistant.\n\n"
                 "I can help you with:\n"
                 "• Understanding your skill gaps\n"
                 "• Finding the right learning interventions\n"

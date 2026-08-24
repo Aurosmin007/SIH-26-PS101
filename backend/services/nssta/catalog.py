@@ -27,6 +27,6 @@ def get_recommendations_for_gaps(gaps: List[Dict], role_name: str = "", top_n: i
             if role_name and role_name in prog.get("target_roles", []):
                 score += 0.3
         if score > 0:
-            scored.append({"programme": prog, "score": round(score, 3)})
+            scored.append({"programme": prog, "score": min(1.0, round(score, 3))})
     scored.sort(key=lambda x: -x["score"])
     return scored[:top_n]

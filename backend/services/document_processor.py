@@ -79,12 +79,25 @@ def clean_text(text: str) -> str:
 
 def chunk_text(text: str, chunk_size: int = 3000, overlap: int = 200) -> list[str]:
     """Split text into overlapping chunks for LLM processing."""
+    if not text:
+        return []
+    
+    # If the text is smaller than a single chunk, return it directly
+    if len(text) <= chunk_size:
+        return [text]
+
     chunks = []
     start = 0
+    step = max(1, chunk_size - overlap)
+
     while start < len(text):
         end = min(start + chunk_size, len(text))
         chunks.append(text[start:end])
-        start = end - overlap
-        if start >= len(text):
+        
+        # Prevent infinite loop when reaching the end of the text
+        if end == len(text):
             break
+            
+        start += step
+
     return chunks
