@@ -1,0 +1,11 @@
+{
+  "departments": [
+    {"name": "National Statistical Office", "code": "NSO", "divisions": ["Data Analytics", "Survey Operations", "National Accounts", "Price Statistics", "Labour Statistics", "Social Statistics"]},
+    {"name": "Field Operations Division", "code": "FOD", "divisions": ["North Zone", "South Zone", "East Zone", "West Zone", "Central Zone"]},
+    {"name": "National Data Archive", "code": "NAD", "divisions": ["Data Management", "Metadata", "Dissemination", "IT Infrastructure"]},
+    {"name": "Central Statistical Office", "code": "CSO", "divisions": ["Industrial Statistics", "Agricultural Statistics", "Economic Statistics", "SDG Monitoring"]},
+    {"name": "NSSTA", "code": "NSSTA", "divisions": ["Training", "Research", "Publications", "Consultancy"]},
+    {"name": "Ministry of Statistics & PI", "code": "MoSPI", "divisions": ["Policy", "International Relations", "Administration", "Accounts"]},
+    {"name": "State Directorate of Economics & Statistics", "code": "DES", "divisions": ["District Statistics", "Agricultural Statistics", "Price Statistics", "Civil Registration"]}
+  ]
+}

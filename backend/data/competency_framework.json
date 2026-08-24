@@ -1,0 +1,91 @@
+{
+  "domains": [
+    {
+      "name": "Statistical",
+      "description": "Core statistical methodology and domain expertise",
+      "color": "#3B82F6",
+      "competencies": [
+        {"name": "Survey Design", "description": "Design of statistical surveys, questionnaires and sampling frames", "tags": ["survey", "methodology"], "is_emerging": false},
+        {"name": "Sampling Methods", "description": "Simple random, stratified, cluster, systematic and multistage sampling", "tags": ["sampling", "methodology"], "is_emerging": false},
+        {"name": "Statistical Inference", "description": "Hypothesis testing, confidence intervals, p-values, regression", "tags": ["inference", "statistics"], "is_emerging": false},
+        {"name": "National Accounts", "description": "GDP, GVA, PFCE, GCF, national income aggregates, input-output tables", "tags": ["macro", "national"], "is_emerging": false},
+        {"name": "Price Statistics", "description": "CPI, WPI, PPI construction, index numbers, deflators", "tags": ["prices", "index"], "is_emerging": false},
+        {"name": "Labour Statistics", "description": "PLFS methodology, employment, unemployment, LFPR, workforce concepts", "tags": ["labour", "employment"], "is_emerging": false},
+        {"name": "Agricultural Statistics", "description": "Crop estimation, area statistics, production forecasting, FASAL", "tags": ["agriculture", "crops"], "is_emerging": false},
+        {"name": "Industrial Statistics", "description": "ASI, IIP, manufacturing output, enterprise surveys", "tags": ["industry", "manufacturing"], "is_emerging": false},
+        {"name": "SDG Indicators", "description": "SDG indicator framework, monitoring methodology, NSO role, VNR", "tags": ["SDG", "global"], "is_emerging": false},
+        {"name": "Metadata Standards", "description": "SDMX, DDI, ISO 11179, metadata frameworks, data dictionaries", "tags": ["metadata", "standards"], "is_emerging": false},
+        {"name": "Data Quality", "description": "Quality dimensions, NQAF, validation, error detection, data cleaning", "tags": ["quality", "validation"], "is_emerging": false},
+        {"name": "Official Statistics Methodology", "description": "UN Fundamental Principles, NSSO methodology, MoSPI statistical processes", "tags": ["official", "methodology"], "is_emerging": false},
+        {"name": "Statistical Disclosure Control", "description": "Confidentiality, anonymization, cell suppression, noise addition", "tags": ["privacy", "confidentiality"], "is_emerging": false},
+        {"name": "Administrative Data", "description": "Integration of administrative records with survey data, registers", "tags": ["administrative", "registers"], "is_emerging": true},
+        {"name": "Time Series Analysis", "description": "ARIMA, seasonal adjustment, X-13, trend analysis, forecasting", "tags": ["time-series", "forecasting"], "is_emerging": false},
+        {"name": "Econometrics", "description": "Panel data, instrumental variables, OLS, logit, probit, IV estimation", "tags": ["econometrics", "regression"], "is_emerging": false}
+      ]
+    },
+    {
+      "name": "Technical",
+      "description": "Digital and programming skills for modern data work",
+      "color": "#10B981",
+      "competencies": [
+        {"name": "Python", "description": "Python programming for data analysis, automation and AI/ML", "tags": ["programming", "python"], "is_emerging": false},
+        {"name": "R Programming", "description": "R for statistical computing, tidyverse, ggplot2, survey package", "tags": ["programming", "R"], "is_emerging": false},
+        {"name": "SQL", "description": "Relational databases, query writing, data extraction, PostgreSQL, SQLite", "tags": ["database", "SQL"], "is_emerging": false},
+        {"name": "Stata", "description": "Stata for survey data analysis, do-files, complex survey estimation", "tags": ["stata", "software"], "is_emerging": false},
+        {"name": "SPSS", "description": "SPSS for statistical analysis, syntax, data management", "tags": ["spss", "software"], "is_emerging": false},
+        {"name": "GIS", "description": "Geographic Information Systems, QGIS, spatial data, mapping", "tags": ["GIS", "mapping"], "is_emerging": true},
+        {"name": "Data Visualization", "description": "Dashboards, charts, Tableau, Power BI, D3.js, ggplot2", "tags": ["visualization", "dashboards"], "is_emerging": false},
+        {"name": "Excel & Spreadsheets", "description": "Advanced Excel, pivot tables, VBA, data analysis toolpack", "tags": ["excel", "spreadsheets"], "is_emerging": false},
+        {"name": "APIs & Web Services", "description": "REST APIs, JSON, data collection from APIs, web scraping concepts", "tags": ["API", "web"], "is_emerging": true},
+        {"name": "Open Data", "description": "Open data platforms, data.gov.in, SPARQL, linked data, OGD portal", "tags": ["opendata", "portal"], "is_emerging": true},
+        {"name": "Data Engineering", "description": "ETL pipelines, data warehousing, data lakes, Apache Spark, Kafka", "tags": ["engineering", "pipelines"], "is_emerging": true},
+        {"name": "AI & Machine Learning", "description": "Supervised/unsupervised learning, scikit-learn, neural networks, model evaluation", "tags": ["AI", "ML"], "is_emerging": true},
+        {"name": "Big Data", "description": "Hadoop, Spark, distributed computing, large-scale data processing", "tags": ["bigdata", "distributed"], "is_emerging": true},
+        {"name": "Cloud Computing", "description": "AWS, Azure, GCP, NIC MeghRaj, serverless, cloud storage", "tags": ["cloud", "infrastructure"], "is_emerging": true}
+      ]
+    },
+    {
+      "name": "Digital Governance",
+      "description": "Digital public infrastructure and governance competencies",
+      "color": "#8B5CF6",
+      "competencies": [
+        {"name": "Cybersecurity", "description": "Information security, threat awareness, secure practices, CERT-In guidelines", "tags": ["security", "cyber"], "is_emerging": false},
+        {"name": "Data Privacy", "description": "PDPB, data protection principles, consent management, PII handling", "tags": ["privacy", "PDPB"], "is_emerging": true},
+        {"name": "Digital Signatures", "description": "PKI, DSC, e-sign, digital identity, NIC CA", "tags": ["PKI", "esign"], "is_emerging": false},
+        {"name": "Government Cloud", "description": "MeghRaj, NIC cloud, data residency, GCC compliance", "tags": ["cloud", "government"], "is_emerging": true},
+        {"name": "Digital Public Infrastructure", "description": "Aadhaar, DIGI-LOCKER, UPI, ONDC, India Stack, DPI architecture", "tags": ["DPI", "IndiaStack"], "is_emerging": true},
+        {"name": "Secure Data Sharing", "description": "Data sharing protocols, secure APIs, data access controls, DigiSahamati", "tags": ["sharing", "security"], "is_emerging": true},
+        {"name": "Data Governance", "description": "Data governance frameworks, stewardship, cataloging, lineage, DAMA", "tags": ["governance", "stewardship"], "is_emerging": true},
+        {"name": "Responsible AI", "description": "AI ethics, bias detection, explainability, NITI Aayog AI principles", "tags": ["ethics", "AI"], "is_emerging": true}
+      ]
+    },
+    {
+      "name": "Behavioural",
+      "description": "Soft skills and professional competencies",
+      "color": "#F59E0B",
+      "competencies": [
+        {"name": "Communication", "description": "Written, verbal and presentation skills for statistical outputs", "tags": ["communication", "soft-skills"], "is_emerging": false},
+        {"name": "Leadership", "description": "Team leadership, decision making, motivation, managing performance", "tags": ["leadership", "management"], "is_emerging": false},
+        {"name": "Ethics & Integrity", "description": "Professional ethics, statistical independence, intellectual honesty", "tags": ["ethics", "integrity"], "is_emerging": false},
+        {"name": "Decision Making", "description": "Evidence-based decisions, critical thinking, risk assessment", "tags": ["decision", "critical-thinking"], "is_emerging": false},
+        {"name": "Collaboration", "description": "Teamwork, inter-departmental cooperation, stakeholder engagement", "tags": ["teamwork", "collaboration"], "is_emerging": false},
+        {"name": "Problem Solving", "description": "Analytical problem solving, root cause analysis, creative solutions", "tags": ["problem-solving", "analytical"], "is_emerging": false},
+        {"name": "Adaptability", "description": "Learning agility, change readiness, resilience, growth mindset", "tags": ["adaptability", "agility"], "is_emerging": false},
+        {"name": "Change Management", "description": "Managing organizational change, transition planning, stakeholder buy-in", "tags": ["change", "management"], "is_emerging": false}
+      ]
+    },
+    {
+      "name": "Managerial",
+      "description": "Management and leadership competencies for senior officials",
+      "color": "#EF4444",
+      "competencies": [
+        {"name": "Project Management", "description": "Planning, execution, monitoring, PMI/PRINCE2 principles, Agile", "tags": ["project", "management"], "is_emerging": false},
+        {"name": "Team Management", "description": "People management, performance appraisal, mentoring, delegation", "tags": ["team", "HR"], "is_emerging": false},
+        {"name": "Strategic Planning", "description": "Strategic thinking, long-term planning, OKRs, balanced scorecard", "tags": ["strategy", "planning"], "is_emerging": false},
+        {"name": "Stakeholder Management", "description": "Identifying and managing stakeholders, communication plans, influence", "tags": ["stakeholders", "influence"], "is_emerging": false},
+        {"name": "Monitoring & Evaluation", "description": "M&E frameworks, logframes, indicator tracking, impact assessment", "tags": ["M&E", "evaluation"], "is_emerging": false},
+        {"name": "Policy Support", "description": "Statistical evidence for policy, policy briefs, note writing, advocacy", "tags": ["policy", "evidence"], "is_emerging": false}
+      ]
+    }
+  ]
+}

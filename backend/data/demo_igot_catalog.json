@@ -1,0 +1,302 @@
+[
+  {
+    "id": "igot-001", "title": "AI & Big Data for Government Officials",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Introduction to Artificial Intelligence, Machine Learning, and Big Data analytics for government decision-making. Covers AI concepts, real use cases in public administration, and hands-on demos.",
+    "learning_outcomes": ["Understand AI/ML fundamentals", "Apply AI concepts to governance", "Evaluate Big Data tools"],
+    "competency_tags": ["AI & Machine Learning", "Big Data", "Data Governance"],
+    "tags": ["AI", "BigData", "governance", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-002", "title": "Python for Data Analysis",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "8 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Hands-on Python programming for government data analysis using pandas, NumPy, matplotlib and seaborn. Focused on statistical datasets relevant to MoSPI workflows.",
+    "learning_outcomes": ["Write Python scripts for data cleaning", "Use pandas for tabular data", "Create charts with matplotlib"],
+    "competency_tags": ["Python", "Data Visualization", "Statistical Inference"],
+    "tags": ["Python", "pandas", "data", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-003", "title": "Data-Driven Decision Making",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Evidence-based decision making using data analytics and visualization. Covers dashboards, KPIs, data storytelling and policy brief preparation.",
+    "learning_outcomes": ["Build data dashboards", "Interpret statistical indicators", "Write policy-focused data summaries"],
+    "competency_tags": ["Data Visualization", "Policy Support", "Communication"],
+    "tags": ["decision-making", "analytics", "policy", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-004", "title": "Introduction to GIS for Government",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "6 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Geographic Information Systems fundamentals: spatial data, QGIS tools, mapping administrative boundaries, and creating statistical maps for official publications.",
+    "learning_outcomes": ["Understand GIS concepts", "Use QGIS for mapping", "Create choropleth maps for statistics"],
+    "competency_tags": ["GIS", "Data Visualization", "Survey Design"],
+    "tags": ["GIS", "QGIS", "mapping", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-005", "title": "Cybersecurity Awareness for Government Officials",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "3 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Foundational cybersecurity for government staff: phishing, password hygiene, secure email, device security, CERT-In advisories and incident reporting.",
+    "learning_outcomes": ["Identify cyber threats", "Follow secure practices", "Report cyber incidents"],
+    "competency_tags": ["Cybersecurity", "Data Privacy", "Secure Data Sharing"],
+    "tags": ["security", "cyber", "awareness", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-006", "title": "SQL for Data Analysis",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Structured Query Language for querying government databases: SELECT, JOINs, aggregations, subqueries, and extracting statistical indicators from administrative databases.",
+    "learning_outcomes": ["Write SQL queries", "Perform data aggregation", "Join multiple tables for analysis"],
+    "competency_tags": ["SQL", "Data Engineering", "Administrative Data"],
+    "tags": ["SQL", "database", "query", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-007", "title": "Machine Learning Fundamentals",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "10 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Core ML concepts: supervised and unsupervised learning, classification, regression, clustering, model evaluation and applications in government analytics.",
+    "learning_outcomes": ["Understand ML algorithms", "Build basic predictive models", "Evaluate model performance"],
+    "competency_tags": ["AI & Machine Learning", "Python", "Statistical Inference"],
+    "tags": ["ML", "machine-learning", "models", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-008", "title": "Data Visualization with Power BI",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "6 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Build interactive dashboards and reports using Microsoft Power BI. Import data, design visuals, create KPI cards and publish statistical dashboards.",
+    "learning_outcomes": ["Connect data sources to Power BI", "Build interactive dashboards", "Publish reports"],
+    "competency_tags": ["Data Visualization", "SQL", "Policy Support"],
+    "tags": ["PowerBI", "dashboard", "visualization", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-009", "title": "Cloud Computing Essentials",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Introduction to cloud computing for government: concepts, MeghRaj cloud, NIC infrastructure, cloud storage, security and compliance for official data.",
+    "learning_outcomes": ["Understand cloud service models", "Navigate MeghRaj cloud", "Apply cloud security principles"],
+    "competency_tags": ["Cloud Computing", "Government Cloud", "Cybersecurity"],
+    "tags": ["cloud", "MeghRaj", "NIC", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-010", "title": "Digital Public Infrastructure & India Stack",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Understanding India's Digital Public Infrastructure: Aadhaar, UPI, DigiLocker, ONDC, Beckn protocol and their role in digital governance and statistics.",
+    "learning_outcomes": ["Explain DPI architecture", "Understand India Stack components", "Apply DPI for data collection"],
+    "competency_tags": ["Digital Public Infrastructure", "APIs & Web Services", "Open Data"],
+    "tags": ["DPI", "Aadhaar", "India-Stack", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-011", "title": "Statistical Methods for Surveys",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "7 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Comprehensive statistical methods for national surveys: estimation theory, variance estimation, imputation, weighting and calibration.",
+    "learning_outcomes": ["Apply complex survey estimation", "Calculate design-based variance", "Implement post-stratification weighting"],
+    "competency_tags": ["Sampling Methods", "Survey Design", "Statistical Inference"],
+    "tags": ["survey", "sampling", "estimation", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-012", "title": "Leadership & Team Management for Government",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Leadership skills for government officials: team motivation, delegation, performance management, conflict resolution and building high-performing teams.",
+    "learning_outcomes": ["Apply leadership styles", "Conduct performance reviews", "Resolve team conflicts"],
+    "competency_tags": ["Leadership", "Team Management", "Communication"],
+    "tags": ["leadership", "team", "management", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-013", "title": "R Programming for Statistics",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "8 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "R programming for statistical analysis: tidyverse, dplyr, ggplot2, survey package, time series and econometric modelling using official data.",
+    "learning_outcomes": ["Use R for data wrangling", "Create publication-quality charts", "Run complex survey analysis in R"],
+    "competency_tags": ["R Programming", "Statistical Inference", "Data Visualization"],
+    "tags": ["R", "tidyverse", "statistics", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-014", "title": "Ethics, Integrity & Anti-Corruption",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "3 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Ethics and integrity for government servants: code of conduct, prevention of corruption, conflict of interest, whistleblower protection and ethical decision-making.",
+    "learning_outcomes": ["Apply code of conduct", "Identify conflict of interest", "Make ethical decisions"],
+    "competency_tags": ["Ethics & Integrity", "Decision Making", "Responsible AI"],
+    "tags": ["ethics", "integrity", "conduct", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-015", "title": "Project Management for Government",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "6 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Project management principles for government: planning, risk management, stakeholder communication, monitoring & evaluation, and project closure.",
+    "learning_outcomes": ["Create project plans", "Manage risks and issues", "Track project KPIs"],
+    "competency_tags": ["Project Management", "Monitoring & Evaluation", "Stakeholder Management"],
+    "tags": ["PM", "project", "planning", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-016", "title": "Open Data & National Data Governance Framework",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "India's Open Data policy, data.gov.in, National Data Governance Framework, open formats, metadata standards and publishing official statistics.",
+    "learning_outcomes": ["Use data.gov.in portal", "Understand NDGF", "Publish open datasets"],
+    "competency_tags": ["Open Data", "Data Governance", "Metadata Standards"],
+    "tags": ["opendata", "governance", "NDGF", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-017", "title": "Communication & Presentation Skills",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Effective written and oral communication for government officials: report writing, policy briefs, presentations, and communicating statistics to non-technical audiences.",
+    "learning_outcomes": ["Write clear government reports", "Present statistical findings", "Adapt communication for audiences"],
+    "competency_tags": ["Communication", "Policy Support", "Data Visualization"],
+    "tags": ["communication", "presentation", "writing", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-018", "title": "Data Privacy & Personal Data Protection",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "India's Personal Data Protection Bill, data subject rights, consent management, PII handling, anonymization and government data sharing obligations.",
+    "learning_outcomes": ["Understand PDPB requirements", "Implement data protection measures", "Anonymize statistical microdata"],
+    "competency_tags": ["Data Privacy", "Statistical Disclosure Control", "Cybersecurity"],
+    "tags": ["privacy", "PDPB", "protection", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-019", "title": "Time Series Analysis & Forecasting",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "6 Hours",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Time series methods: ARIMA, seasonal decomposition, X-13-ARIMA-SEATS, trend analysis and short-term economic forecasting for official statistics.",
+    "learning_outcomes": ["Apply ARIMA modelling", "Perform seasonal adjustment", "Generate short-term economic forecasts"],
+    "competency_tags": ["Time Series Analysis", "Econometrics", "Statistical Inference"],
+    "tags": ["time-series", "ARIMA", "forecasting", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-020", "title": "SDG Indicator Framework & Monitoring",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "India's SDG monitoring framework: tier classification, NSO's role, VNR reporting, indicator computation, data sources and SDG dashboard usage.",
+    "learning_outcomes": ["Compute SDG indicators", "Prepare VNR reports", "Use SDG monitoring dashboard"],
+    "competency_tags": ["SDG Indicators", "Official Statistics Methodology", "Metadata Standards"],
+    "tags": ["SDG", "monitoring", "VNR", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-021", "title": "National Accounts Statistics",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "8 Hours",
+    "difficulty": "Advanced", "language": "English",
+    "description": "India's national accounts: GDP compilation, GVA by industry, back series, SNA 2008 framework, base year revision and advance estimates.",
+    "learning_outcomes": ["Understand SNA 2008", "Compile GDP using production approach", "Interpret national accounts aggregates"],
+    "competency_tags": ["National Accounts", "Econometrics", "Official Statistics Methodology"],
+    "tags": ["GDP", "national-accounts", "SNA", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-022", "title": "Applied Machine Learning for Government Analytics",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "12 Hours",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Advanced ML applications for government: predictive modelling, anomaly detection, text classification, NLP for official documents and model deployment.",
+    "learning_outcomes": ["Build production ML models", "Apply NLP to government documents", "Deploy models on cloud"],
+    "competency_tags": ["AI & Machine Learning", "Python", "Data Engineering", "Cloud Computing"],
+    "tags": ["ML", "advanced", "deployment", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-023", "title": "Data Engineering & ETL Pipelines",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "8 Hours",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Building data pipelines for official statistics: ETL design, Apache Spark, data validation, data lineage, and integrating administrative records.",
+    "learning_outcomes": ["Design ETL pipelines", "Use Apache Spark for large data", "Implement data quality checks"],
+    "competency_tags": ["Data Engineering", "Big Data", "Administrative Data", "SQL"],
+    "tags": ["ETL", "Spark", "pipeline", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-024", "title": "Responsible AI & Ethics in Government",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Ethical AI principles for public sector: bias in algorithms, explainability, NITI Aayog AI principles, fairness, accountability and AI governance frameworks.",
+    "learning_outcomes": ["Identify AI bias", "Apply explainability techniques", "Implement AI governance"],
+    "competency_tags": ["Responsible AI", "AI & Machine Learning", "Data Governance"],
+    "tags": ["responsible-AI", "ethics", "fairness", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-025", "title": "Strategic Planning & Policy Analysis",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Strategic planning for senior government officials: SWOT analysis, OKRs, balanced scorecard, policy analysis frameworks and evidence-based policymaking.",
+    "learning_outcomes": ["Develop strategic plans", "Apply OKR framework", "Prepare evidence-based policy notes"],
+    "competency_tags": ["Strategic Planning", "Policy Support", "Monitoring & Evaluation"],
+    "tags": ["strategy", "policy", "OKR", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-026", "title": "Stakeholder Management & Communication",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Managing government stakeholders: identifying stakeholders, communication plans, negotiation, conflict management and inter-ministerial coordination.",
+    "learning_outcomes": ["Map stakeholders", "Create stakeholder communication plans", "Negotiate effectively"],
+    "competency_tags": ["Stakeholder Management", "Communication", "Leadership"],
+    "tags": ["stakeholders", "negotiation", "coordination", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-027", "title": "Data Quality Management",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "National Quality Assurance Framework (NQAF), data quality dimensions, validation rules, error detection, imputation and dissemination quality standards.",
+    "learning_outcomes": ["Apply NQAF principles", "Design validation rules", "Implement imputation methods"],
+    "competency_tags": ["Data Quality", "Survey Design", "Metadata Standards"],
+    "tags": ["quality", "NQAF", "validation", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-028", "title": "Python Fundamentals for Beginners",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "6 Hours",
+    "difficulty": "Beginner", "language": "English",
+    "description": "Beginner Python: variables, data types, loops, functions, file I/O, and basic data processing. No prior programming experience required.",
+    "learning_outcomes": ["Write basic Python programs", "Process files with Python", "Automate repetitive tasks"],
+    "competency_tags": ["Python", "Data Engineering"],
+    "tags": ["Python", "beginner", "programming", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-029", "title": "Price Statistics: CPI & WPI",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "5 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Consumer Price Index and Wholesale Price Index compilation: basket selection, price collection, index calculation, seasonal adjustment and dissemination.",
+    "learning_outcomes": ["Compile CPI/WPI indices", "Apply Laspeyres formula", "Interpret inflation indicators"],
+    "competency_tags": ["Price Statistics", "Statistical Inference", "Official Statistics Methodology"],
+    "tags": ["CPI", "WPI", "price", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  },
+  {
+    "id": "igot-030", "title": "Change Management in Government",
+    "provider": "iGOT Karmayogi", "mode": "Online / Self-Paced", "duration": "4 Hours",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Leading organizational change in government: Kotter's 8-step model, managing resistance, communication strategies and embedding change culture.",
+    "learning_outcomes": ["Apply change frameworks", "Manage resistance to change", "Sustain organizational change"],
+    "competency_tags": ["Change Management", "Leadership", "Stakeholder Management"],
+    "tags": ["change", "transformation", "leadership", "iGOT"],
+    "course_url": "https://igotkarmayogi.gov.in/", "launch_url": "https://igotkarmayogi.gov.in/"
+  }
+]

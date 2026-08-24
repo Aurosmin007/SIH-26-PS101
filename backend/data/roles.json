@@ -1,0 +1,181 @@
+{
+  "roles": [
+    {
+      "name": "Junior Statistical Officer",
+      "description": "Entry-level statistical officer responsible for data collection, verification and basic analysis",
+      "department": "General",
+      "level": 1,
+      "competency_requirements": {
+        "Survey Design": {"required": 55, "priority": 2},
+        "Sampling Methods": {"required": 60, "priority": 2},
+        "Statistical Inference": {"required": 50, "priority": 1},
+        "Data Quality": {"required": 65, "priority": 2},
+        "Official Statistics Methodology": {"required": 55, "priority": 2},
+        "Excel & Spreadsheets": {"required": 70, "priority": 2},
+        "SQL": {"required": 45, "priority": 1},
+        "Python": {"required": 35, "priority": 1},
+        "Communication": {"required": 60, "priority": 2},
+        "Ethics & Integrity": {"required": 70, "priority": 3},
+        "Collaboration": {"required": 60, "priority": 1},
+        "Adaptability": {"required": 55, "priority": 1}
+      }
+    },
+    {
+      "name": "Statistical Officer",
+      "description": "Mid-level officer conducting surveys, analysis and reporting",
+      "department": "General",
+      "level": 2,
+      "competency_requirements": {
+        "Survey Design": {"required": 70, "priority": 3},
+        "Sampling Methods": {"required": 72, "priority": 3},
+        "Statistical Inference": {"required": 68, "priority": 2},
+        "Data Quality": {"required": 72, "priority": 3},
+        "Official Statistics Methodology": {"required": 70, "priority": 3},
+        "Python": {"required": 55, "priority": 2},
+        "R Programming": {"required": 50, "priority": 2},
+        "SQL": {"required": 58, "priority": 2},
+        "Data Visualization": {"required": 60, "priority": 2},
+        "Excel & Spreadsheets": {"required": 75, "priority": 2},
+        "Metadata Standards": {"required": 55, "priority": 1},
+        "Communication": {"required": 68, "priority": 2},
+        "Ethics & Integrity": {"required": 75, "priority": 3},
+        "Problem Solving": {"required": 65, "priority": 2}
+      }
+    },
+    {
+      "name": "Senior Statistical Officer",
+      "description": "Senior officer leading statistical operations, mentoring juniors, and supporting policy",
+      "department": "General",
+      "level": 3,
+      "competency_requirements": {
+        "Survey Design": {"required": 80, "priority": 3},
+        "Sampling Methods": {"required": 80, "priority": 3},
+        "Statistical Inference": {"required": 78, "priority": 3},
+        "Data Quality": {"required": 82, "priority": 3},
+        "Official Statistics Methodology": {"required": 82, "priority": 3},
+        "National Accounts": {"required": 65, "priority": 2},
+        "Python": {"required": 70, "priority": 3},
+        "R Programming": {"required": 65, "priority": 2},
+        "SQL": {"required": 65, "priority": 2},
+        "Data Visualization": {"required": 75, "priority": 3},
+        "AI & Machine Learning": {"required": 60, "priority": 2},
+        "GIS": {"required": 50, "priority": 1},
+        "Metadata Standards": {"required": 65, "priority": 2},
+        "Leadership": {"required": 70, "priority": 2},
+        "Communication": {"required": 78, "priority": 3},
+        "Project Management": {"required": 68, "priority": 2},
+        "Policy Support": {"required": 65, "priority": 2}
+      }
+    },
+    {
+      "name": "Assistant Director",
+      "description": "Section head responsible for statistical programmes and team management",
+      "department": "General",
+      "level": 4,
+      "competency_requirements": {
+        "Survey Design": {"required": 82, "priority": 3},
+        "Sampling Methods": {"required": 80, "priority": 3},
+        "Data Quality": {"required": 82, "priority": 3},
+        "Official Statistics Methodology": {"required": 85, "priority": 3},
+        "National Accounts": {"required": 72, "priority": 2},
+        "SDG Indicators": {"required": 68, "priority": 2},
+        "Python": {"required": 68, "priority": 2},
+        "SQL": {"required": 65, "priority": 2},
+        "Data Visualization": {"required": 75, "priority": 2},
+        "AI & Machine Learning": {"required": 65, "priority": 2},
+        "Data Governance": {"required": 65, "priority": 2},
+        "Leadership": {"required": 78, "priority": 3},
+        "Communication": {"required": 80, "priority": 3},
+        "Stakeholder Management": {"required": 72, "priority": 3},
+        "Project Management": {"required": 75, "priority": 3},
+        "Team Management": {"required": 72, "priority": 3},
+        "Policy Support": {"required": 72, "priority": 3}
+      }
+    },
+    {
+      "name": "Deputy Director",
+      "description": "Senior management role overseeing multiple statistical programmes and policy engagement",
+      "department": "General",
+      "level": 5,
+      "competency_requirements": {
+        "Survey Design": {"required": 85, "priority": 3},
+        "Official Statistics Methodology": {"required": 88, "priority": 3},
+        "National Accounts": {"required": 78, "priority": 3},
+        "SDG Indicators": {"required": 75, "priority": 3},
+        "Data Quality": {"required": 85, "priority": 3},
+        "Data Governance": {"required": 75, "priority": 3},
+        "AI & Machine Learning": {"required": 68, "priority": 2},
+        "Responsible AI": {"required": 65, "priority": 2},
+        "Data Privacy": {"required": 68, "priority": 2},
+        "Leadership": {"required": 85, "priority": 3},
+        "Communication": {"required": 85, "priority": 3},
+        "Stakeholder Management": {"required": 80, "priority": 3},
+        "Strategic Planning": {"required": 78, "priority": 3},
+        "Team Management": {"required": 82, "priority": 3},
+        "Policy Support": {"required": 82, "priority": 3},
+        "Monitoring & Evaluation": {"required": 72, "priority": 2}
+      }
+    },
+    {
+      "name": "Data Analyst",
+      "description": "Specialist in data analysis, dashboards and statistical modelling using modern tools",
+      "department": "Data Analytics",
+      "level": 2,
+      "competency_requirements": {
+        "Python": {"required": 80, "priority": 3},
+        "R Programming": {"required": 70, "priority": 2},
+        "SQL": {"required": 75, "priority": 3},
+        "Data Visualization": {"required": 82, "priority": 3},
+        "Statistical Inference": {"required": 72, "priority": 3},
+        "AI & Machine Learning": {"required": 72, "priority": 3},
+        "Data Engineering": {"required": 65, "priority": 2},
+        "Big Data": {"required": 58, "priority": 2},
+        "APIs & Web Services": {"required": 62, "priority": 2},
+        "Open Data": {"required": 60, "priority": 2},
+        "Excel & Spreadsheets": {"required": 70, "priority": 2},
+        "Problem Solving": {"required": 78, "priority": 3},
+        "Communication": {"required": 72, "priority": 2}
+      }
+    },
+    {
+      "name": "Survey Officer",
+      "description": "Field operations officer managing data collection, enumeration and quality control",
+      "department": "Field Operations",
+      "level": 2,
+      "competency_requirements": {
+        "Survey Design": {"required": 78, "priority": 3},
+        "Sampling Methods": {"required": 75, "priority": 3},
+        "Data Quality": {"required": 80, "priority": 3},
+        "Official Statistics Methodology": {"required": 72, "priority": 3},
+        "Agricultural Statistics": {"required": 65, "priority": 2},
+        "Labour Statistics": {"required": 62, "priority": 2},
+        "GIS": {"required": 55, "priority": 2},
+        "Excel & Spreadsheets": {"required": 68, "priority": 2},
+        "Communication": {"required": 75, "priority": 3},
+        "Problem Solving": {"required": 70, "priority": 2},
+        "Collaboration": {"required": 72, "priority": 2},
+        "Ethics & Integrity": {"required": 78, "priority": 3}
+      }
+    },
+    {
+      "name": "Statistical Programmer",
+      "description": "Specialist in programming, data pipelines and automation for statistical production",
+      "department": "Technology",
+      "level": 2,
+      "competency_requirements": {
+        "Python": {"required": 85, "priority": 3},
+        "R Programming": {"required": 75, "priority": 3},
+        "SQL": {"required": 80, "priority": 3},
+        "Stata": {"required": 65, "priority": 2},
+        "Data Engineering": {"required": 78, "priority": 3},
+        "APIs & Web Services": {"required": 72, "priority": 3},
+        "Big Data": {"required": 65, "priority": 2},
+        "Cloud Computing": {"required": 60, "priority": 2},
+        "Cybersecurity": {"required": 62, "priority": 2},
+        "Statistical Inference": {"required": 68, "priority": 2},
+        "AI & Machine Learning": {"required": 75, "priority": 3},
+        "Data Visualization": {"required": 65, "priority": 2}
+      }
+    }
+  ]
+}

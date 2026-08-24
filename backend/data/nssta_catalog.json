@@ -1,0 +1,167 @@
+[
+  {
+    "id": "nssta-001", "title": "Advanced Survey Sampling: Design & Weight Calibration",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "5 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Rigorous training on complex sample design, multistage sampling, weight derivation, calibration estimators, bootstrap variance estimation and software implementation in R.",
+    "competency_tags": ["Sampling Methods", "Survey Design", "Statistical Inference", "R Programming"],
+    "target_roles": ["Senior Statistical Officer", "Statistical Officer", "Survey Officer"],
+    "recommended_gap": 20, "training_category": "Statistical Methods",
+    "eligibility": "Statistical Officers and above", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-002", "title": "National Accounts Statistics & SNA 2008",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "5 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Comprehensive training on India's national accounts compilation methodology, SNA 2008 framework, supply-use tables, institutional sector accounts and GDP revision policy.",
+    "competency_tags": ["National Accounts", "Econometrics", "Official Statistics Methodology"],
+    "target_roles": ["Assistant Director", "Deputy Director", "Senior Statistical Officer"],
+    "recommended_gap": 25, "training_category": "Macro Statistics",
+    "eligibility": "Officers with national accounts background", "mode_of_application": "Nomination via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-003", "title": "Data Quality Assessment & NQAF",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "3 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "National Quality Assurance Framework (NQAF) for official statistics: quality dimensions, self-assessment protocols, peer review and dissemination quality standards.",
+    "competency_tags": ["Data Quality", "Survey Design", "Metadata Standards"],
+    "target_roles": ["Statistical Officer", "Senior Statistical Officer", "Assistant Director"],
+    "recommended_gap": 15, "training_category": "Data Quality",
+    "eligibility": "All Statistical Officers", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-004", "title": "GIS Applications in Official Statistics",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "4 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Practical GIS for official statistics: spatial data collection, QGIS, creating statistical maps, choropleth maps, area frame construction and field enumeration support.",
+    "competency_tags": ["GIS", "Survey Design", "Data Visualization"],
+    "target_roles": ["Survey Officer", "Statistical Officer", "Junior Statistical Officer"],
+    "recommended_gap": 20, "training_category": "Technology",
+    "eligibility": "Officers involved in survey operations", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-005", "title": "Price Statistics: Methodology & Compilation",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "4 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "CPI and WPI methodology, basket construction, price data collection, index compilation using Laspeyres formula, seasonal adjustment with X-13-ARIMA and dissemination.",
+    "competency_tags": ["Price Statistics", "Statistical Inference", "Time Series Analysis"],
+    "target_roles": ["Statistical Officer", "Senior Statistical Officer"],
+    "recommended_gap": 20, "training_category": "Price Statistics",
+    "eligibility": "Officers working on price statistics", "mode_of_application": "Nomination via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-006", "title": "Agricultural Statistics: Estimation Methodology",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "4 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Crop area and production estimation, FASAL methodology, agricultural surveys, remote sensing in crop estimation, ICS and EARAS schemes.",
+    "competency_tags": ["Agricultural Statistics", "Sampling Methods", "Survey Design"],
+    "target_roles": ["Survey Officer", "Statistical Officer", "Junior Statistical Officer"],
+    "recommended_gap": 18, "training_category": "Agricultural Statistics",
+    "eligibility": "Officers in state/district offices", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-007", "title": "SDG Indicators: Methodology & Monitoring",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "3 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Sustainable Development Goals monitoring in India: tier classification, computation methodology, data gaps, VNR preparation and NSO's coordination role.",
+    "competency_tags": ["SDG Indicators", "Official Statistics Methodology", "Metadata Standards"],
+    "target_roles": ["Statistical Officer", "Senior Statistical Officer", "Assistant Director"],
+    "recommended_gap": 20, "training_category": "Statistical Methods",
+    "eligibility": "Officers involved in SDG monitoring", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-008", "title": "R Programming for Statistical Analysis",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "5 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Hands-on R workshop: data manipulation with dplyr, visualization with ggplot2, complex survey analysis using the survey package, and report generation with R Markdown.",
+    "competency_tags": ["R Programming", "Data Visualization", "Sampling Methods"],
+    "target_roles": ["Data Analyst", "Statistical Programmer", "Statistical Officer"],
+    "recommended_gap": 22, "training_category": "Technology",
+    "eligibility": "Officers with basic statistical background", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-009", "title": "Econometrics for Policy Analysis",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "5 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Applied econometrics: OLS, panel data models, instrumental variables, logit/probit, VAR models and microsimulation for policy impact assessment.",
+    "competency_tags": ["Econometrics", "Statistical Inference", "Time Series Analysis"],
+    "target_roles": ["Senior Statistical Officer", "Assistant Director", "Data Analyst"],
+    "recommended_gap": 25, "training_category": "Statistical Methods",
+    "eligibility": "Officers with statistics/economics background", "mode_of_application": "Nomination via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-010", "title": "Statistical Disclosure Control & Microdata Protection",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "3 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Protecting confidentiality of statistical microdata: cell suppression, rounding, noise addition, synthetic data generation and SDMX metadata for disclosure control.",
+    "competency_tags": ["Statistical Disclosure Control", "Data Privacy", "Metadata Standards"],
+    "target_roles": ["Senior Statistical Officer", "Assistant Director"],
+    "recommended_gap": 20, "training_category": "Statistical Methods",
+    "eligibility": "Officers handling sensitive survey microdata", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-011", "title": "Python & Data Science for Official Statistics",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "5 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Python data science workshop tailored to MoSPI workflows: pandas, NumPy, scikit-learn, data validation pipelines and visualization using official Indian statistical datasets.",
+    "competency_tags": ["Python", "AI & Machine Learning", "Data Engineering"],
+    "target_roles": ["Data Analyst", "Statistical Programmer", "Statistical Officer"],
+    "recommended_gap": 25, "training_category": "Technology",
+    "eligibility": "Officers with basic Python knowledge", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-012", "title": "Administrative Data Integration",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "3 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Integrating administrative records with surveys: register-based statistics, record linkage, data harmonization, quality assessment and international best practices.",
+    "competency_tags": ["Administrative Data", "Data Quality", "Data Engineering"],
+    "target_roles": ["Statistical Officer", "Senior Statistical Officer", "Data Analyst"],
+    "recommended_gap": 18, "training_category": "Statistical Methods",
+    "eligibility": "Officers with survey data experience", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-013", "title": "Labour Statistics: PLFS Methodology",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "3 Days",
+    "difficulty": "Intermediate", "language": "English",
+    "description": "Periodic Labour Force Survey methodology: concepts of employment/unemployment, UPSS/CWS/CDS approaches, LFPR, WPR computation and quarterly estimation.",
+    "competency_tags": ["Labour Statistics", "Survey Design", "Sampling Methods"],
+    "target_roles": ["Survey Officer", "Statistical Officer"],
+    "recommended_gap": 18, "training_category": "Labour Statistics",
+    "eligibility": "Officers involved in PLFS", "mode_of_application": "Apply via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-014", "title": "AI & Machine Learning in Official Statistics",
+    "provider": "NSSTA (Greater Noida)", "mode": "Hybrid / Blended", "duration": "5 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Cutting-edge applications of AI/ML in official statistics: automated data collection, nowcasting, satellite imagery for agriculture, text mining for administrative data and web scraping ethics.",
+    "competency_tags": ["AI & Machine Learning", "Big Data", "Python", "Administrative Data"],
+    "target_roles": ["Data Analyst", "Statistical Programmer", "Senior Statistical Officer"],
+    "recommended_gap": 28, "training_category": "Technology",
+    "eligibility": "Officers with programming background", "mode_of_application": "Nomination via Department",
+    "course_url": "https://mospi.gov.in/nssta"
+  },
+  {
+    "id": "nssta-015", "title": "Statistical Leadership & Management",
+    "provider": "NSSTA (Greater Noida)", "mode": "Offline / Residential", "duration": "4 Days",
+    "difficulty": "Advanced", "language": "English",
+    "description": "Senior management programme for statistical leaders: statistical system management, stakeholder relationships, strategic planning for NSOs, communication of statistics and organizational leadership.",
+    "competency_tags": ["Leadership", "Strategic Planning", "Communication", "Team Management"],
+    "target_roles": ["Deputy Director", "Assistant Director"],
+    "recommended_gap": 20, "training_category": "Leadership & Management",
+    "eligibility": "Assistant Directors and above", "mode_of_application": "Nomination by Department Head",
+    "course_url": "https://mospi.gov.in/nssta"
+  }
+]
